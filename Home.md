@@ -53,7 +53,7 @@ Dưới đây là phân tích và so sánh 5 sản phẩm tương tự đang có
 
 Dưới đây là mô hình kinh doanh của Nutri-planner, làm nổi bật **Giá trị độc bản (Unique Value Proposition)**:
 
-> 🖼️ *[Chèn hình ảnh sơ đồ Business Canvas của nhóm vào đây]*
+![Business Canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/Business%20Canvas.png)
 
 * **Unique Value Proposition (UVP):** Cung cấp giải pháp theo dõi calo rảnh tay bằng AI với cơ sở dữ liệu món ăn Việt Nam chuẩn xác nhất, giúp người bận rộn vẫn có thể quản lý vóc dáng hiệu quả.
 
