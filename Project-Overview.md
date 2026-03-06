@@ -17,7 +17,16 @@ Tài liệu này tổng hợp toàn bộ thông tin quản lý, nghiên cứu v�
 ## 1. Project Overview
 
 * **Project Name:** Nutri-planner
-* **Slogan:** *"Thấu hiểu món Việt, nâng tầm vóc dáng."*
+* **Slogan:** *-Thấu hiểu món Việt, nâng tầm vóc dáng.
+
+-Ăn món Việt, khỏe chuẩn chuyên gia.
+
+-Đam mê ẩm thực - tích cực giảm cân
+
+-Không cần suy nghĩ phải ăn gì - chúng tôi sẽ quyết định cho bạn.
+
+-Khỏe mạnh từ bên trong
+" *
 * **Purpose and Goals:**
   * Xây dựng ứng dụng di động hỗ trợ người Việt theo dõi dinh dưỡng và quản lý cân nặng tự động.
   * Ứng dụng AI nhận diện hình ảnh món ăn, đặc biệt là các món thuần Việt (Phở, Cơm tấm, Bún bò...), giúp việc nhập liệu nhanh chóng thay vì nhập tay thủ công.
