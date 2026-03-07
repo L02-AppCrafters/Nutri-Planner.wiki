@@ -5,10 +5,10 @@ Tài liệu này tổng hợp toàn bộ thông tin quản lý, nghiên cứu v�
 
 ---
 
-## 📑 Mục lục (Table of Contents)
+## Mục lục (Table of Contents)
 1. [Project Overview](#1-project-overview)
 2. [Market Research](#2-market-research)
-3. [Business Model Canvas](#3-business-model-canvas)
+3. [Business Canvas](#3-business-canvas)
 4. [MVP Features](#4-mvp-features)
 5. [User Flows](#5-user-flows)
 
@@ -16,70 +16,62 @@ Tài liệu này tổng hợp toàn bộ thông tin quản lý, nghiên cứu v�
 
 ## 1. Project Overview
 
-* **Project Name:** Nutri-planner
-* **Slogan:** *-Thấu hiểu món Việt, nâng tầm vóc dáng.
-
--Ăn món Việt, khỏe chuẩn chuyên gia.
-
--Đam mê ẩm thực - tích cực giảm cân
-
--Không cần suy nghĩ phải ăn gì - chúng tôi sẽ quyết định cho bạn.
-
--Khỏe mạnh từ bên trong
-" *
-* **Purpose and Goals:**
-  * Xây dựng ứng dụng di động hỗ trợ người Việt theo dõi dinh dưỡng và quản lý cân nặng tự động.
-  * Ứng dụng AI nhận diện hình ảnh món ăn, đặc biệt là các món thuần Việt (Phở, Cơm tấm, Bún bò...), giúp việc nhập liệu nhanh chóng thay vì nhập tay thủ công.
-  * Cá nhân hóa TDEE và Macro dựa trên thông số cơ thể riêng biệt.
+- **Project Name:** Nutri-planner.
+- **Slogan:** Thấu hiểu món Việt, nâng tầm vóc dáng.
+- **Purpose and Goals:**
+  - Xây dựng ứng dụng di động hỗ trợ người Việt theo dõi dinh dưỡng và quản lý cân nặng tự động.
+  - Ứng dụng AI nhận diện hình ảnh món ăn, đặc biệt là các món thuần Việt (Phở, Cơm tấm, Bún bò...), giúp việc nhập liệu nhanh chóng thay vì nhập tay thủ công.
+  - Cá nhân hóa TDEE và Macro dựa trên thông số cơ thể riêng biệt.
 
 ---
 
 ## 2. Market Research
 
-Dưới đây là phân tích và so sánh 5 sản phẩm tương tự đang có trên thị trường:
+Để xây dựng một ứng dụng cạnh tranh, nhóm đã phân tích 5 ứng dụng quản lý dinh dưỡng phổ biến nhất hiện nay đối với người dùng Việt Nam, bao gồm cả các sản phẩm toàn cầu và nội địa:
 
-| Tính năng / App | MyFitnessPal | FatSecret | Yazio | Calo (App Việt) | **Nutri-planner (Our)** |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Quét ảnh bằng AI** | ❌ (Chỉ quét mã vạch) | ❌ | ❌ | ❌ | ✅ |
-| **Database Món Việt** | Ít | Trung bình | Rất ít | Nhiều | **Rất nhiều** |
-| **Gợi ý thực đơn** | Trả phí | Không | Trả phí | Có | **Có (Cá nhân hóa)** |
-| **Giá cả** | Rất cao | Cao | Cao | Vừa | **Cạnh tranh / Freemium** |
+**MyFitnessPal:** Dẫn đầu thị trường toàn cầu với cơ sở dữ liệu thực phẩm khổng lồ và cộng đồng lớn. Ứng dụng cho phép quét mã vạch và kết nối với nhiều thiết bị đeo thông minh. Tuy nhiên, dữ liệu món ăn Việt Nam chủ yếu do cộng đồng tự đóng góp nên thường thiếu tính đồng nhất và sai lệch về lượng calo.
 
-> ** Insights & Opportunities:** Hầu hết các app lớn trên thị trường đều thiếu hụt trầm trọng cơ sở dữ liệu về ẩm thực Việt Nam và bắt người dùng phải nhập liệu thủ công rất mất thời gian. Nutri-planner ra đời để lấp đầy khoảng trống này bằng công nghệ AI Scan tiện lợi.
+**Eatsy:** Ứng dụng phát triển bởi người Việt, sở hữu cơ sở dữ liệu món ăn bản địa phong phú và chính xác cao (từ phở, bún bò đến các loại chè). Giao diện thân thiện với người dùng trong nước nhưng tính năng tự động hóa (như AI nhận diện hình ảnh) chưa thực sự mạnh mẽ.
+
+**Lose It!**: Nổi bật với tính năng nhận diện món ăn qua hình ảnh (Snap It) khá thông minh và giao diện trực quan. Nhược điểm lớn nhất là ứng dụng tập trung vào thị trường Âu Mỹ, dẫn đến việc nhận diện và tính toán calo cho ẩm thực Việt Nam cực kỳ kém.
+
+**FatSecret:** Cung cấp hoàn toàn miễn phí các tính năng theo dõi cốt lõi (nhật ký ăn uống, biểu đồ cân nặng) mà các ứng dụng khác thường thu phí. Ứng dụng có hỗ trợ tiếng Việt khá tốt nhưng thiếu vắng hoàn toàn công nghệ AI tự động hóa trong việc ghi nhận bữa ăn.
+
+**YAZIO:** Giao diện hiện đại, tập trung mạnh vào các chế độ ăn kiêng cụ thể như nhịn ăn gián đoạn (Intermittent Fasting). Tương tự các app ngoại khác, cơ sở dữ liệu món ăn Việt Nam của YAZIO rất hạn chế và tính năng quét thực phẩm tự động chưa tối ưu cho bao bì nội địa.
+
+Bảng so sánh các sản phẩm hiện có:
+
+| **Tên ứng dụng**                  | **MyFitnessPal**                                                   | **Eatsy**                                                          | **Lose It!**                                                  | **FatSecret**                                                                    | **YAZIO**                                                      |
+|-----------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|---------------------------------------------------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------|
+| **Cơ sở dữ liệu món Việt**        | Trung bình                                                         | Rất tốt                                                            | Hạn chế                                                       | Tốt                                                                              | Rất hạn chế                                                    |
+| **Tính năng Tự động/AI**          | Quét mã vạch tốt, nhận diện ảnh ở mức cơ bản                       | Quét mã vạch, chưa có AI nhận diện ảnh sâu                         | AI nhận diện ảnh (Snap It) hoạt động mượt mà                  | Chỉ hỗ trợ quét mã vạch thủ công                                                 | Không có AI nhận diện hình ảnh                                 |
+| **Điểm mạnh cốt lõi**             | Hệ sinh thái lớn, kết nối nhiều thiết bị                           | Thuần Việt, dữ liệu bản địa hóa cực tốt                            | Trải nghiệm người dùng (UX) xuất sắc                          | Miễn phí 100% các tính năng cơ bản                                               | Hỗ trợ nhịn ăn gián đoạn chuyên sâu                            |
+| **Nhược điểm đối với người Việt** | Dữ liệu món ăn đường phố/nấu tại nhà của Việt Nam thiếu chuẩn xác. | Thiếu các tính năng tự động hóa thông minh, ít tích hợp phần cứng. | Gần như không nhận diện đúng các món ăn đặc thù của Việt Nam. | Không có công nghệ nhận diện tự động, thao tác nhập liệu thủ công tốn thời gian. | Rào cản ngôn ngữ, thiếu hụt nghiêm trọng dữ liệu ẩm thực Việt. |
+
+> **Insights & Opportunities:** Các app trên thị trường đều hiện nay còn thiếu cơ sở dữ liệu về ẩm thực Việt Nam và bắt người dùng phải nhập liệu thủ công rất mất thời gian. Rào cản về thao tác nhập liệu khiến người dùng rất dễ nản lòng và bỏ cuộc sau 1-2 tuần vì phải gõ tìm kiếm từng món ăn. Ngoài ra, các app ngoại thường gợi ý thực đơn với các nguyên liệu khó tìm hoặc đắt đỏ tại Việt Nam (như măng tây, cá hồi, quả bơ). Nutri-planner ra đời để lấp đầy khoảng trống này bằng công nghệ AI Scan tiện lợi.
 
 ---
 
-## 3. Business Model Canvas
+## 3. Business Canvas
 
-Dưới đây là mô hình kinh doanh của Nutri-planner, làm nổi bật **Giá trị độc bản (Unique Value Proposition)**:
+Business Canvas được trình bày trong hình sau:
 
-![Business Canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/Business%20Canvas.png)
-
-* **Unique Value Proposition (UVP):** Cung cấp giải pháp theo dõi calo rảnh tay bằng AI với cơ sở dữ liệu món ăn Việt Nam chuẩn xác nhất, giúp người bận rộn vẫn có thể quản lý vóc dáng hiệu quả.
+![Business Canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/business-canvas.png)
 
 ---
 
-## 4. MVP Features (Tính năng tối thiểu)
+## 4. MVP Features
 
-Các tính năng cốt lõi được lựa chọn cho phiên bản đầu tiên (MVP) dựa trên Ma trận Tác động - Nỗ lực:
+Impact-Effort Matrix được trình bày trong hình sau:
 
-1. **AI Food Scanner:** Chụp ảnh món ăn để tự động nhận diện và tính toán lượng calo/macro.
-2. **Personalized TDEE Calculator:** Tính toán chỉ số cơ thể khi người dùng tạo tài khoản.
-3. **Vietnamese Food Database:** Kho dữ liệu chuyên sâu về ẩm thực Việt Nam.
-4. **Daily Log & Progress Tracking:** Biểu đồ theo dõi lượng calo nạp vào so với mục tiêu.
+![Business Canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/impact-effort-matrix.png)
 
-> 🖼️ *[Chèn hình ảnh sơ đồ Impact-Effort Matrix vào đây]*
-> 
-> **Lý do lựa chọn:** Đây là những tính năng mang lại "Tác động cao" (High Impact) cho người dùng trong việc giải quyết nỗi đau lười nhập liệu, với mức "Nỗ lực" (Effort) nằm trong khả năng thực hiện của nhóm trong khuôn khổ môn học.
+- Quick Wins: Việc xây dựng các thành phần giao diện (UI components) thu thập thông tin và hiện thực các công thức toán tính toán yêu cầu chi phí và nỗ lực lập trình thấp. Tuy nhiên, giá trị mang lại cao vì nó định hình toàn bộ luồng nghiệp vụ (Business Logic) và thiết lập mục tiêu cá nhân hóa cho từng tài khoản.
+- Major Projects: Việc Tích hợp API nhận diện yêu cầu kỹ thuật xử lý bất đồng bộ (asynchronous processing), quản lý lỗi mạng (error handling) và cấu trúc lại các tệp JSON phức tạp. Đây là tính năng cốt lõi tạo ra lợi thế cạnh tranh, xứng đáng để đầu tư tối đa thời gian. Khi phát triển Biểu đồ theo dõi lượng calo nạp vào so với mục tiêu, việc render một biểu đồ động đòi hỏi nỗ lực nhiều, phải xử lý liên kết dữ liệu thời gian thực (real-time data binding), đảm bảo hiệu năng của luồng giao diện (UI thread) khi người dùng thao tác trượt, thu phóng, hoặc chuyển đổi ngữ cảnh dữ liệu giữa các ngày và tuần.
+- Fill-ins: Việc Chỉnh sửa thủ công dữ liệu bữa ăn chỉ yêu cầu các thao tác CRUD (Create, Read, Update, Delete) cơ bản trên cơ sở dữ liệu nội bộ.
+- Time Wasters: Việc xây dựng một cộng đồng người dùng thu nhỏ đòi hỏi kiến trúc cơ sở dữ liệu phức tạp, back-end mạnh và cần quản lý nội dung (kiểm duyệt).
 
 ---
 
 ## 5. User Flows
 
-Các luồng thao tác cơ bản của người dùng trong hệ thống:
-
-### Flow 1: Đăng ký & Thiết lập hồ sơ sức khỏe
-> 🖼️ *[Chèn hình ảnh sơ đồ User Flow 1 vào đây]*
-
-### Flow 2: Ghi nhật ký ăn uống bằng AI Scanner
-> 🖼️ *[Chèn hình ảnh sơ đồ User Flow 2 vào đây]*
