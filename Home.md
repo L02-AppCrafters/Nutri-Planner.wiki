@@ -1,7 +1,4 @@
-# Welcome to Nutri-planner Wiki
-
-Chào mừng bạn đến với Wiki chính thức của dự án **Nutri-planner** - Phát triển bởi **L02-AppCrafters**. 
-Tài liệu này tổng hợp toàn bộ thông tin quản lý, nghiên cứu và thiết kế của dự án.
+# Nutri-Planner Wiki
 
 ---
 
@@ -16,12 +13,9 @@ Tài liệu này tổng hợp toàn bộ thông tin quản lý, nghiên cứu v�
 
 ## 1. Project Overview
 
-- **Project Name:** Nutri-planner.
-- **Slogan:** Thấu hiểu món Việt, nâng tầm vóc dáng.
-- **Purpose and Goals:**
-  - Xây dựng ứng dụng di động hỗ trợ người Việt theo dõi dinh dưỡng và quản lý cân nặng tự động.
-  - Ứng dụng AI nhận diện hình ảnh món ăn, đặc biệt là các món thuần Việt (Phở, Cơm tấm, Bún bò...), giúp việc nhập liệu nhanh chóng thay vì nhập tay thủ công.
-  - Cá nhân hóa TDEE và Macro dựa trên thông số cơ thể riêng biệt.
+- **Project Name:** Nutri-Planner.
+- **Slogan:** "Tự động hóa ghi chép - Tối ưu hóa cho ẩm thực Việt."
+- **Purpose and Goals:** Dự án được xây dựng nhằm giải quyết rào cản lớn nhất trong việc quản lý cân nặng và dinh dưỡng tại Việt Nam: sự mệt mỏi, thiếu chính xác và tốn thời gian khi phải nhập liệu thủ công từng món ăn. Ứng dụng hoạt động như một giải pháp phần mềm trung gian thông minh, loại bỏ các thao tác gõ phím truyền thống bằng cách tích hợp trực tiếp các API nhận diện hình ảnh. Mục đích cốt lõi của phần mềm là tự động hóa quá trình thu thập, phân tích và lưu trữ dữ liệu dinh dưỡng các món ăn bản địa, qua đó giúp người dùng duy trì kỷ luật theo dõi sức khỏe dài hạn một cách liền mạch và ít rào cản nhất.
 
 ---
 
@@ -56,7 +50,7 @@ Bảng so sánh các sản phẩm hiện có:
 
 Business Canvas được trình bày trong hình sau:
 
-![Business Canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/business-canvas.png)
+![business-canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/business-canvas.png)
 
 ---
 
@@ -64,7 +58,7 @@ Business Canvas được trình bày trong hình sau:
 
 Impact-Effort Matrix được trình bày trong hình sau:
 
-![Business Canvas](https://github.com/L02-AppCrafters/.github/blob/main/images/impact-effort-matrix.png)
+![impact-effort-matrix](https://github.com/L02-AppCrafters/.github/blob/main/images/impact-effort-matrix.png)
 
 - Quick Wins: Việc xây dựng các thành phần giao diện (UI components) thu thập thông tin và hiện thực các công thức toán tính toán yêu cầu chi phí và nỗ lực lập trình thấp. Tuy nhiên, giá trị mang lại cao vì nó định hình toàn bộ luồng nghiệp vụ (Business Logic) và thiết lập mục tiêu cá nhân hóa cho từng tài khoản.
 - Major Projects: Việc Tích hợp API nhận diện yêu cầu kỹ thuật xử lý bất đồng bộ (asynchronous processing), quản lý lỗi mạng (error handling) và cấu trúc lại các tệp JSON phức tạp. Đây là tính năng cốt lõi tạo ra lợi thế cạnh tranh, xứng đáng để đầu tư tối đa thời gian. Khi phát triển Biểu đồ theo dõi lượng calo nạp vào so với mục tiêu, việc render một biểu đồ động đòi hỏi nỗ lực nhiều, phải xử lý liên kết dữ liệu thời gian thực (real-time data binding), đảm bảo hiệu năng của luồng giao diện (UI thread) khi người dùng thao tác trượt, thu phóng, hoặc chuyển đổi ngữ cảnh dữ liệu giữa các ngày và tuần.
@@ -74,4 +68,12 @@ Impact-Effort Matrix được trình bày trong hình sau:
 ---
 
 ## 5. User Flows
+
+User flow cho tính năng Tích hợp API nhận diện món ăn được trình bày trong hình sau:
+
+![user-flow-calorie-tracking-chart.png](https://github.com/L02-AppCrafters/.github/blob/main/images/user-flow-calorie-tracking-chart.png)
+
+User flow cho tính năng Biểu đồ theo dõi lượng Calo được trình bày trong hình sau:
+
+![user-flow-integrating-food-recognition-api.png](https://github.com/L02-AppCrafters/.github/blob/main/images/user-flow-integrating-food-recognition-api.png)
 
