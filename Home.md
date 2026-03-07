@@ -25,7 +25,11 @@
 
 **MyFitnessPal:** Dẫn đầu thị trường toàn cầu với cơ sở dữ liệu thực phẩm khổng lồ và cộng đồng lớn. Ứng dụng cho phép quét mã vạch và kết nối với nhiều thiết bị đeo thông minh. Tuy nhiên, dữ liệu món ăn Việt Nam chủ yếu do cộng đồng tự đóng góp nên thường thiếu tính đồng nhất và sai lệch về lượng calo.
 
+![myfitnesspal.png](https://github.com/L02-AppCrafters/.github/blob/main/images/myfitnesspal.png)
+
 **Eatsy:** Ứng dụng phát triển bởi người Việt, sở hữu cơ sở dữ liệu món ăn bản địa phong phú và chính xác cao (từ phở, bún bò đến các loại chè). Giao diện thân thiện với người dùng trong nước nhưng tính năng tự động hóa (như AI nhận diện hình ảnh) chưa thực sự mạnh mẽ.
+
+![eatsy.png](https://github.com/L02-AppCrafters/.github/blob/main/images/eatsy.png)
 
 **Lose It!**: Nổi bật với tính năng nhận diện món ăn qua hình ảnh (Snap It) khá thông minh và giao diện trực quan. Nhược điểm lớn nhất là ứng dụng tập trung vào thị trường Âu Mỹ, dẫn đến việc nhận diện và tính toán calo cho ẩm thực Việt Nam cực kỳ kém.
 
