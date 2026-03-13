@@ -14,7 +14,7 @@
 ## 1. Project Overview
 
 - **Project Name:** Nutri-Planner.
-- **Slogan:** "Tự động hóa ghi chép - Tối ưu hóa cho ẩm thực Việt."
+- **Slogan:** "We are what we eat."
 - **Purpose and Goals:** Dự án được xây dựng nhằm giải quyết rào cản lớn nhất trong việc quản lý cân nặng và dinh dưỡng tại Việt Nam: sự mệt mỏi, thiếu chính xác và tốn thời gian khi phải nhập liệu thủ công từng món ăn. Ứng dụng hoạt động như một giải pháp phần mềm trung gian thông minh, loại bỏ các thao tác gõ phím truyền thống bằng cách tích hợp trực tiếp các API nhận diện hình ảnh. Mục đích cốt lõi của phần mềm là tự động hóa quá trình thu thập, phân tích và lưu trữ dữ liệu dinh dưỡng các món ăn bản địa, qua đó giúp người dùng duy trì kỷ luật theo dõi sức khỏe dài hạn một cách liền mạch và ít rào cản nhất.
 
 ---
